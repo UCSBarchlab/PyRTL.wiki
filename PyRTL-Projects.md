@@ -2,13 +2,13 @@ These are ideas for projects to implement in pyrtl. They might be libraries/pack
 
 # Write in PyRTL
 
-## Hardware Blocks
+### Hardware Blocks
 - Floating Point Unit
 - Simple bus controller
   - I2C, Spi, or Amba
 - Do pyrtl implementation of standard synthesis benchmarks
 
-## Example Hardware
+### Example Hardware
 - MIPS core
   - Update implementation to most recent pyrtl
   - Do a more modern MIPS implementation (e.g., R3000)
@@ -17,11 +17,11 @@ These are ideas for projects to implement in pyrtl. They might be libraries/pack
 
 # Write PyRTL
 
-## Extensions/Improvements
+### Extensions/Improvements
 - Signed operations library
 - Map ROMs to mux trees
 
-## VLSI
+### VLSI
 - Place and route
 - Content Addressable Memory?
 - Investigate standard cell chip production
