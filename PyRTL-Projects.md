@@ -3,10 +3,11 @@ These are ideas for projects to implement in pyrtl. They might be libraries/pack
 - Signed operations library
 - Floating Point Unit
 - MIPS
-* Update implementation to most recent pyrtl
-* Do a more modern MIPS implementation (e.g., R3000)
-* Include more/all syscalls to run real software
-- Simple bus controller (e.g., I2C, Spi, etc.)
+  - Update implementation to most recent pyrtl
+  - Do a more modern MIPS implementation (e.g., R3000)
+  - Include more/all syscalls to run real software
+- Simple bus controller
+  - I2C, Spi, or Amba
 - Map ROMs to mux trees
 - Do pyrtl implementation of standard synthesis benchmarks
 - Place and route
