@@ -20,12 +20,12 @@ A larger, more fully-fleshed-out hardware system.
 # Write PyRTL
 
 ### Extensions/Improvements
-Making pyrtl more usable or better.
+Making pyrtl more usable or more efficient.
 - Signed operations library
 - Map ROMs to mux trees
+- Content Addressable Memory?
 
 ### VLSI
 VLSI stands for Very Large Scale Integration.
 - Place and route
-- Content Addressable Memory?
 - Investigate standard cell chip production
