@@ -11,11 +11,11 @@ A generally useful block you might put in your design.
 
 ### Example Hardware
 A larger, more fully-fleshed-out hardware system.
-- MIPS core
+- MIPS core (R2000 already done)
   - Update implementation to most recent pyrtl
   - Do a more modern MIPS implementation (e.g., R3000)
   - Include more/all syscalls to run real software
-- GPU
+- GPU (not started)
 
 # Write PyRTL
 
