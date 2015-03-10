@@ -26,6 +26,7 @@ Making pyrtl more usable or more efficient.
 - Signed operations library
 - Map ROMs to mux trees
 - Content Addressable Memory?
+- Unsigned > and < support for synthesis (decomposition)
 
 ### VLSI
 VLSI stands for Very Large Scale Integration.
