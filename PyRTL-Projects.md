@@ -31,3 +31,6 @@ Making pyrtl more usable or more efficient.
 VLSI stands for Very Large Scale Integration.
 - Place and route
 - Investigate standard cell chip production
+
+### Advanced Tasks
+- NAND Synthesis 
