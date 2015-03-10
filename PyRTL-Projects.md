@@ -8,6 +8,8 @@ A generally useful block you might put in your design.
 - Simple bus controller
   - I2C, Spi, or Amba
 - Do pyrtl implementation of standard synthesis benchmarks
+- Wallace Tree (multiplier)
+- Cogge Stone Adder (and other adders)
 
 ### Example Hardware
 A larger, more fully-fleshed-out hardware system.
