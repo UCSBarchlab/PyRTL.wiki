@@ -4,12 +4,12 @@ These are ideas for projects to implement in pyrtl. They might be libraries/pack
 
 ### Hardware Blocks
 A generally useful block you might put in your design.
-- Floating Point Unit
 - Simple bus controller
   - I2C, Spi, or Amba
 - Do pyrtl implementation of standard synthesis benchmarks
 - Wallace Tree (multiplier)
 - Cogge Stone Adder (and other adders)
+- Floating Point Unit
 
 ### Example Hardware
 A larger, more fully-fleshed-out hardware system.
@@ -17,6 +17,8 @@ A larger, more fully-fleshed-out hardware system.
   - Update implementation to most recent pyrtl
   - Do a more modern MIPS implementation (e.g., R3000)
   - Include more/all syscalls to run real software
+- A re-write of our SurfNOC network on chip router in pyrtl
+  - the verilog is available in another archlab repo
 - GPU (not started)
 
 # Write PyRTL
