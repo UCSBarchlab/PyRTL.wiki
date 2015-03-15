@@ -45,14 +45,19 @@ These are ideas for projects to implement in pyrtl including libraries, packages
 
 ## Modifications to PyRTL core functionality
 
-### Extensions/Improvements
+### Smaller Extensions and Improvements
 - Standardize docstrings across pyrtl/
 - A nice web front-end for the tutorial
 - Automatically run examples as part of tests to verify changes haven't broken them
 - Moar Tests!  Check/increase unit test coverage
 - Map ROMs to mux trees
 - Support for Content Addressable Memory / TCAM
-- configurable synthesis targeting different adder/multipliers
+
+### Improved Synthesis (see passes.py)
+- Add basic synthesis for multiply (see issue tracker and useful RTL blocks discussed above)
+- Tree-based AND, OR, XOR conversion instead of linear
+- Smarter use of adders (ripple carry v. kogge-stone)
+- Configurable synthesis targeting different adder/multipliers
 
 ### VLSI
 VLSI stands for Very Large Scale Integration.
