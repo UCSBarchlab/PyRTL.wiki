@@ -1,9 +1,9 @@
-These are ideas for projects to implement in pyrtl. They might be libraries/packages/cores that a general user could find useful, or improvements to the features and functionalities of pyrtl itself.
+These are ideas for projects to implement in pyrtl including libraries, packages, or RTL cores that a general user could find useful, or improvements to the features and functionalities of pyrtl itself.  If you are starting to working on one of these projects please add it to the issue tracker and assign it to yourself so we can coordinate better and have a place to discuss options.
 
-# Write in PyRTL
+# Things to write in PyRTL
 
-### Hardware Blocks
-A generally useful block you might put in your design.
+### Useful Hardware Blocks (for rtllib/)
+A generally useful blocks you might put in your design.
 - Simple bus controller
   - I2C, Spi, or Amba
 - Do pyrtl implementation of [standard synthesis benchmarks](http://bears.ece.ucsb.edu/cad/)
@@ -11,7 +11,7 @@ A generally useful block you might put in your design.
 - Cogge Stone Adder (and other adders)
 - Floating Point Unit
 
-### Example Hardware
+### Full Designs (for rtllib/)
 A larger, more fully-fleshed-out hardware system.
 - MIPS core (R2000 already done)
   - Update implementation to most recent pyrtl
@@ -42,7 +42,7 @@ A larger, more fully-fleshed-out hardware system.
   - [Example prior language](http://www.cs.ucsb.edu/~sherwood/pubs/CASES-controlarch.pdf)
   - [Example machine built in language](http://www.cs.ucsb.edu/~sherwood/pubs/CASES-embeddedMT.pdf)
 
-# Write PyRTL
+# Modifications to PyRTL core functionality
 
 ### Extensions/Improvements
 Making pyrtl more usable or more efficient.
@@ -50,7 +50,6 @@ Making pyrtl more usable or more efficient.
 - Map ROMs to mux trees
 - Support for Content Addressable Memory / TCAM
 - configurable synthesis targeting different adder/multipliers
-- numerous pending issues on the issue tracker
 
 ### VLSI
 VLSI stands for Very Large Scale Integration.
@@ -65,5 +64,23 @@ VLSI stands for Very Large Scale Integration.
 - Use Z3 (no root level imports please though) to implement various checks
   - for example, equivalence checking
 
-### Advanced Tasks
+### Advanced but harder to classify Tasks
 - NAND Synthesis 
+- Support for nested recursive hardware blocks
+
+### Verification, Analysis of, and Improvements to Estimators
+- check area and critical path estimations against real designs
+- add energy estimation and check against real design
+- two reference articles: (Guiding Architectural SRAM Models ICCD 2006 for memories,
+  Logical Effort for logic blocks and registers)
+
+### Add Debug mode
+- track call stack for each wirevector initiated
+- where all errors thrown tell you where the wire was instantiated that is causing
+the problem
+
+### Pyrtl to PyPy simulator
+- Currently simulator is an interpreter for the pyrtl.core block which is slow for long runs
+- create an output pass that will walk through the pyrtl block and output a python simulator
+  for the hardware block.  This can be then run with PyPy or even called with "eval" if you really
+  want to make things crazy
