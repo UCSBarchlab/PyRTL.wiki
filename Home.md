@@ -90,7 +90,7 @@ VLSI stands for Very Large Scale Integration.
 the problem
 
 ### Pyrtl to PyPy simulator
-- Currently simulator is an interpreter for the pyrtl.core block which is slow for long runs
+- Currently simulator is an interpreter which is slow for long runs
 - create an output pass that will walk through the pyrtl block and output a python simulator
   for the hardware block.  This can be then run with PyPy or even called with "eval" if you really
   want to make things crazy
