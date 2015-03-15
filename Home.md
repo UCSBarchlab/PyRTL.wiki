@@ -5,7 +5,7 @@ These are ideas for projects to implement in pyrtl including libraries, packages
 ## Things to write in PyRTL
 
 ### Useful Hardware Blocks (for rtllib/)
-A generally useful blocks you might put in your design.
+- Create a set of generally useful blocks you might put in designs
 - Simple bus controller
   - I2C, Spi, or Amba
 - Do pyrtl implementation of [standard synthesis benchmarks](http://bears.ece.ucsb.edu/cad/)
@@ -14,7 +14,6 @@ A generally useful blocks you might put in your design.
 - Floating Point Unit
 
 ### Full Designs (for rtllib/)
-A larger, more fully-fleshed-out hardware system.
 - MIPS core (R2000 already done)
   - Update implementation to most recent pyrtl
   - Do a more modern MIPS implementation (e.g., R3000)
@@ -24,7 +23,7 @@ A larger, more fully-fleshed-out hardware system.
 - GPU (not started)
 
 ### Libraries
- building domain-specific hardware
+- Libraries for building domain specific hardware functionality
 - Signed operations library that uses two's complement
   - implement comparisons
   - wirevector from signed in
@@ -47,8 +46,10 @@ A larger, more fully-fleshed-out hardware system.
 ## Modifications to PyRTL core functionality
 
 ### Extensions/Improvements
-Making pyrtl more usable or more efficient.
-- Synthesis support for comparison operations (decomposition)
+- Standardize docstrings across pyrtl/
+- A nice web front-end for the tutorial
+- Automatically run examples as part of tests to verify changes haven't broken them
+- Moar Tests!  Check/increase unit test coverage
 - Map ROMs to mux trees
 - Support for Content Addressable Memory / TCAM
 - configurable synthesis targeting different adder/multipliers
@@ -70,13 +71,13 @@ VLSI stands for Very Large Scale Integration.
 - NAND Synthesis 
 - Support for nested recursive hardware blocks
 
-### Verification, Analysis of, and Improvements to Estimators
+### Hardware Estimators
 - check area and critical path estimations against real designs
 - add energy estimation and check against real design
 - two reference articles: (Guiding Architectural SRAM Models ICCD 2006 for memories,
   Logical Effort for logic blocks and registers)
 
-### Add Debug mode
+### Add Debug Mode
 - track call stack for each wirevector initiated
 - where all errors thrown tell you where the wire was instantiated that is causing
 the problem
