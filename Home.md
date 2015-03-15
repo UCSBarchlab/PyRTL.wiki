@@ -1,6 +1,6 @@
 These are ideas for projects to implement in pyrtl including libraries, packages, or RTL cores that a general user could find useful, or improvements to the features and functionalities of pyrtl itself.  If you are starting to working on one of these projects please add it to the issue tracker and assign it to yourself so we can coordinate better and have a place to discuss options.
 
-# Things to write in PyRTL
+## Things to write in PyRTL
 
 ### Useful Hardware Blocks (for rtllib/)
 A generally useful blocks you might put in your design.
@@ -42,7 +42,7 @@ A larger, more fully-fleshed-out hardware system.
   - [Example prior language](http://www.cs.ucsb.edu/~sherwood/pubs/CASES-controlarch.pdf)
   - [Example machine built in language](http://www.cs.ucsb.edu/~sherwood/pubs/CASES-embeddedMT.pdf)
 
-# Modifications to PyRTL core functionality
+## Modifications to PyRTL core functionality
 
 ### Extensions/Improvements
 Making pyrtl more usable or more efficient.
