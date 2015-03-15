@@ -8,14 +8,16 @@ These are ideas for projects to implement in pyrtl including libraries, packages
 - Create a set of generally useful blocks you might put in designs
 - Simple bus controller
   - I2C, Spi, or Amba
-- Do pyrtl implementation of [standard synthesis benchmarks](http://bears.ece.ucsb.edu/cad/)
-- Wallace Tree (multiplier)
+- *Do pyrtl implementation of [standard synthesis benchmarks](http://bears.ece.ucsb.edu/cad/)*
+- *Wallace Tree* (multiplier)
 - Cogge Stone Adder (and other adders)
+- Configurable Montgomery Multiply
+- Configurable Modular Exp.
 - Floating Point Unit
 
 ### Full Designs (for rtllib/)
 - MIPS core (R2000 already done)
-  - Update implementation to most recent pyrtl
+  - Update implementation to use most recent pyrtl
   - Do a more modern MIPS implementation (e.g., R3000)
   - Include more/all syscalls to run real software
 - A re-write of our SurfNOC network on chip router in pyrtl
@@ -24,7 +26,7 @@ These are ideas for projects to implement in pyrtl including libraries, packages
 
 ### Libraries
 - Libraries for building domain specific hardware functionality
-- Signed operations library that uses two's complement
+- *Signed operations library that uses two's complement*
   - implement comparisons
   - wirevector from signed in
 - Crypto library
@@ -54,7 +56,7 @@ These are ideas for projects to implement in pyrtl including libraries, packages
 - Support for Content Addressable Memory / TCAM
 
 ### Improved Synthesis (see passes.py)
-- Add basic synthesis for multiply (see issue tracker and useful RTL blocks discussed above)
+- *Add basic synthesis for multiply* (see issue tracker and useful RTL blocks discussed above)
 - Tree-based AND, OR, XOR conversion instead of linear
 - Smarter use of adders (ripple carry v. kogge-stone)
 - Configurable synthesis targeting different adder/multipliers
@@ -65,7 +67,7 @@ VLSI stands for Very Large Scale Integration.
   - example open source equivalent is [QRouter](http://opencircuitdesign.com/qrouter/)
   - want to find simple new algorithm
 - Investigate standard cell chip production
-  - start with really small verilog design and push through ECE tools
+  - *start with really small verilog design and push through ECE tools*
   - this would serve as reference to guide pyrtl flow
 
 ### Integration with Formal Solver
