@@ -1,6 +1,6 @@
 # PyRTL Projects
 
-These are ideas for projects to implement in pyrtl including libraries, packages, or RTL cores that a general user could find useful, or improvements to the features and functionalities of pyrtl itself.  If you are starting to working on one of these projects please add it to the issue tracker and assign it to yourself so we can coordinate better and have a place to discuss options.
+These are ideas for projects to implement in pyrtl including libraries, packages, or RTL cores that a general user could find useful, or improvements to the features and functionalities of pyrtl itself.  If you are starting to working on one of these projects please add it to the issue tracker and assign it to yourself so we can coordinate better and have a place to discuss options.  High priority features ***look like this***.
 
 ## Things to write in PyRTL
 
