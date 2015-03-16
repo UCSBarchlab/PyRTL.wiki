@@ -58,6 +58,7 @@ These are ideas for projects to implement in pyrtl including libraries, packages
 ### Improved Synthesis (see passes.py)
 - ***Add basic synthesis for multiply*** (see issue tracker and useful RTL blocks discussed above)
 - Tree-based AND, OR, XOR conversion instead of linear
+- Tree-based instead of linear implementation of and_all_bits, or_all_bits, ...
 - Smarter use of adders (ripple carry v. kogge-stone)
 - Configurable synthesis targeting different adder/multipliers
 
