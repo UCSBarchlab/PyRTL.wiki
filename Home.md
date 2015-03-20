@@ -16,7 +16,7 @@ These are ideas for projects to implement in pyrtl including libraries, packages
 - Floating Point Unit
 
 ### Full Designs (for rtllib/)
-- Implementation of (AMBER)[http://opencores.org/project,amber]
+- Implementation of [AMBER](http://opencores.org/project,amber)
   - Open source ARM core, existing compiler tool chains target it
 - MIPS core (R2000 already done)
   - Update implementation to use most recent pyrtl
