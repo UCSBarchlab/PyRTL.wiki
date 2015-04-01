@@ -7,7 +7,7 @@ These are ideas for projects to implement in pyrtl including libraries, packages
 ### Useful Hardware Blocks (for rtllib/)
 - Create a set of generally useful blocks you might put in designs
 - Simple bus controller
-  - I2C, Spi, or Amba
+  - I2C, Spi, Wishbone, or Amba
 - ***Do pyrtl implementation of [standard synthesis benchmarks](http://bears.ece.ucsb.edu/cad/)***
 - ***Wallace Tree*** (multiplier)
 - Cogge Stone Adder (and other adders)
@@ -31,6 +31,9 @@ These are ideas for projects to implement in pyrtl including libraries, packages
 - ***Signed operations library that uses two's complement***
   - implement comparisons
   - wirevector from signed in
+- Pipeline Class
+  - Add interlocking
+  - Add support for forwarding
 - Crypto library
   - montgomery multiplication
   - modular exponentiation
