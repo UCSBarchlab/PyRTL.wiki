@@ -9,8 +9,8 @@ These are ideas for projects to implement in pyrtl including libraries, packages
 - Simple bus controller
   - I2C, Spi, Wishbone, or Amba
 - ***Do pyrtl implementation of [standard synthesis benchmarks](http://bears.ece.ucsb.edu/cad/)***
-- ***Wallace Tree*** (multiplier)
-- Cogge Stone Adder (and other adders)
+- ~~***Wallace Tree*** (multiplier)~~
+- ~~Kogge Stone Adder~~ (and other adders)
 - Configurable Montgomery Multiply
 - Configurable Modular Exp.
 - Floating Point Unit
