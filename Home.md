@@ -55,7 +55,7 @@ These are ideas for projects to implement in pyrtl including libraries, packages
 ### Smaller Extensions and Improvements
 - Standardize docstrings across pyrtl/
 - A nice web front-end for the tutorial
-- Automatically run examples as part of tests to verify changes haven't broken them
+- ~~Automatically run examples as part of tests to verify changes haven't broken them~~
 - Moar Tests!  Check/increase unit test coverage
 - Map ROMs to mux trees
 - Support for Content Addressable Memory / TCAM
@@ -90,13 +90,13 @@ VLSI stands for Very Large Scale Integration.
 - two reference articles: (Guiding Architectural SRAM Models ICCD 2006 for memories,
   Logical Effort for logic blocks and registers)
 
-### Add Debug Mode
-- track call stack for each wirevector initiated
-- where all errors thrown tell you where the wire was instantiated that is causing
-the problem
+### ~~Add Debug Mode~~
+- ~~track call stack for each wirevector initiated~~
+- ~~where all errors thrown tell you where the wire was instantiated that is causing
+the problem~~
 
-### Pyrtl to PyPy simulator
-- Currently simulator is an interpreter which is slow for long runs
-- create an output pass that will walk through the pyrtl block and output a python simulator
+### ~~Pyrtl to PyPy simulator~~
+- ~~Currently simulator is an interpreter which is slow for long runs~~
+- ~~create an output pass that will walk through the pyrtl block and output a python simulator
   for the hardware block.  This can be then run with PyPy or even called with "eval" if you really
-  want to make things crazy
+  want to make things crazy~~
