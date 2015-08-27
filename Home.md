@@ -52,6 +52,10 @@ These are ideas for projects to implement in pyrtl including libraries, packages
 
 ## Modifications to PyRTL core functionality
 
+### Path to FPGA
+- Step 1, [confirm that this open source path to FPGA actually works](http://hackaday.com/2015/08/27/learning-verilog-for-fpgas-hardware-at-last/)
+- Step 2, Do it all in PyRTL
+ 
 ### Smaller Extensions and Improvements
 - Standardize docstrings across pyrtl/
 - A nice web front-end for the tutorial
