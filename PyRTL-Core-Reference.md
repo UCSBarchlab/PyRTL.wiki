@@ -1,5 +1,3 @@
-# PyRTL Core Definition
-
 The most up to date reference is/should always be the comments and implementation of Block from core.py.  They are included here for easier reference and readability.  Understanding these operators is helpful both for debugging and writing transforms.
 
 * Most logical and arithmetic ops are pretty self explanatory, each takes exactly two arguments and they should perform the arithmetic or logical operation specified. OPS: ('&','|','^','n','+','-','*').  All inputs must be the same bitwidth.  Logical operations produce as many bits as are in the input, while '+' and '-' produce n+1 bits, and '*' produced 2n bits.
