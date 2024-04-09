@@ -1,1 +1,1 @@
-[Release process documentation](https://github.com/UCSBarchlab/PyRTL/blob/development/release/README.md) has moved to MarkDown.
+Release process documentation has moved to [`release/README.md`](https://github.com/UCSBarchlab/PyRTL/blob/development/release/README.md).
